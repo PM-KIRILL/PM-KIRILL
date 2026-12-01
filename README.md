@@ -1,200 +1,127 @@
-<h1 align="center">Welcome to PM-Kirill's Profile! 🎉</h1>
-
----
-
-### Main Information
-- **👤 Nickname:** PM-Kirill
-- **📛 Name:** Kirill
-- **🎂 Birthday:** 30 June
-- **🌐 Languages:** Russian and English
-- **🇧🇾 Country:** Belarus
-
----
-
-### FAQ
-- 🤖 **I create Discord bots**.
-- 💻 **I'm also a developer on 3 hosting platforms**, and I created my own ones: PM-Nodes and CoreNodes.
-  - [PM-Nodes](https://discord.gg/QxKUVvC98Z) (Closed)
-  - [CoreNodes](https://corenodes.host) (Frozen 😢)
-  - [Baget-inc](https://baget-inc.online) (Closed)
-  - [Deplos](https://deplos.com) (Closed)
-- 🛠️ I also enjoy working with **Arduino** and developing a phishing tool called **EspPortal v3**. [Progress: ~40%].
-
----
-
-<h2 align="center">My Skills <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="32px"></h2>
-
-### Programming Languages
 <div align="center">
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=javascript" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=java" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=rust" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=typescript" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=php" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=cpp" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=css" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=html" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=c" width="60" height="60"></a>
+  <img src="assets/header.svg" alt="kirill@pm-kirill:~$ figlet PM-KIRILL" width="100%">
 </div>
 
----
+<pre>
+<b>kirill@pm-kirill:~$</b> neofetch
 
-### IDEs and Code Editors
-<div align="center">
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=idea" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=pycharm" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=replit" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=visualstudio" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=vscode" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=notepadpp" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=neovim" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=atom" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=androidstudio" width="60" height="60"></a>
-</div>
+                               <b>kirill</b>@<b>pm-kirill</b>
+     (  )                      ────────────────────────────────
+      )  (                     nick ........ PM-Kirill
+    .------.  .-----------.    name ........ Kirill
+    |      |  | &gt;_ ./run  |    birthday .... 30 June
+    |      |] | ▓▓▓▓░░░   |    languages ... Russian, English
+    '------'  '-----------'    location .... Belarus
+             /:::::::::::::\   does ........ discord bots, hosting, arduino
+            '---------------'  web ......... <a href="https://pm-kirill.fun">pm-kirill.fun</a>
+                               ide ......... WebStorm, thx <a href="https://www.jetbrains.com/?from=inputmask">JetBrains</a>
 
----
+                               ░░░ ▒▒▒ ▓▓▓ ███ ▓▓▓ ▒▒▒ ░░░
+</pre>
 
-### Package Managers and Build Tools
-<div align="center">
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=npm" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=pnpm" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=yarn" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=vercel" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=workers" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=vite" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=terraform" width="60" height="60"></a>
-</div>
+<pre>
+<b>kirill@pm-kirill:~$</b> cat about.txt
 
----
+  » I create Discord bots.
+  » I'm a developer on 3 hosting platforms, and I've built my own:
+    PM-Nodes and CoreNodes.
+  » I enjoy working with Arduino and I'm developing a phishing tool
+    called EspPortal v3.
 
-### Frameworks and Libraries
-<div align="center">
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=jquery" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=nuxtjs" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=react" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=vuejs" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=threejs" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=tailwindcss" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=django" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=dotnet" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=electron" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=htmx" width="60" height="60"></a>
-</div>
+<b>kirill@pm-kirill:~$</b> ./espportal --status
 
----
+  EspPortal v3   [████████░░░░░░░░░░░░]  ~40%   in progress
+</pre>
 
-### Databases
-<div align="center">
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=sqlite" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=oracle" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=mysql" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=redis" width="60" height="60"></a>
-</div>
+<pre>
+<b>kirill@pm-kirill:~$</b> ls -l ~/hosting
 
----
+  STATE      PROJECT      ADDRESS
+  ─────────  ───────────  ──────────────────────────────
+  [closed]   PM-Nodes     <a href="https://discord.gg/QxKUVvC98Z">discord.gg/QxKUVvC98Z</a>
+  [frozen]   CoreNodes    <a href="https://corenodes.host">corenodes.host</a>
+  [closed]   Baget-inc    <a href="https://baget-inc.online">baget-inc.online</a>
+  [closed]   Deplos       <a href="https://deplos.com">deplos.com</a>
+</pre>
 
-### Cloud and DevOps Tools
-<div align="center">
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=azure" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=gcp" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=docker" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=kubernetes" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=jenkins" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=githubactions" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=githubpages" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=terraform" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=ngrok" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=heroku" width="60" height="60"></a>
-</div>
+<pre>
+<b>kirill@pm-kirill:~$</b> tree ~/stack
 
----
+  ~/stack
+  ├── languages ....... JavaScript · TypeScript · Java · Rust · C · C++
+  │                     PHP · HTML · CSS
+  ├── frameworks ...... React · Vue · Nuxt · Three.js · Tailwind · htmx
+  │                     jQuery · Django · .NET · Electron
+  ├── databases ....... PostgreSQL · MySQL · SQLite · MongoDB · Redis
+  │                     Oracle
+  ├── cloud-devops .... Docker · Kubernetes · Jenkins · GitHub Actions
+  │                     Azure · GCP · Heroku · GitHub Pages · ngrok
+  ├── build-deploy .... npm · pnpm · Yarn · Vite · Vercel · CF Workers
+  │                     Terraform
+  ├── editors ......... IntelliJ IDEA · PyCharm · VS Code · Neovim · Vim
+  │                     Visual Studio · Android Studio · Notepad++
+  │                     Atom · Replit
+  ├── systems ......... Arch · Debian · Ubuntu · Kali · Proxmox · WSL
+  │                     Windows · GNOME · KDE · Hyprland · Raspberry Pi
+  ├── comms ........... Git · GitHub · Discord · discord.js · Telegram
+  │                     Revolt
+  ├── design .......... Blender · SVG · Google Fonts
+  └── misc ............ Nginx · Tor · Stripe · Bash · htop · Markdown
+                        Chrome · Firefox · DuckDuckGo · Google Analytics
+                        ChatGPT
 
-### Operating Systems and System Tools
-<div align="center">
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=ubuntu" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=windows" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=arch" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=debian" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=linux" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=kali" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=gnome" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=kde" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=proxmox" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=raspberrypi" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=wsl" width="60" height="60"></a>
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=terminal" width="60" height="60"></a>
-</div>
+  10 directories, 82 tools
+</pre>
 
----
+<!-- ascii-graph:start -->
+<pre>
+<b>kirill@pm-kirill:~$</b> ./contrib --ascii --last-year
 
-### Version Control and Collaboration
-<div align="center">
-  <a href="https://pm-kirill.fun"><img src="https://go-skill-icons.vercel.app/api/icons?i=git" width="60" height="60"></a>
-  <a href="https://github.com/PM-Kirill"><img src="https://go-skill-icons.vercel.app/api/icons?i=github" width="60" height="60"></a>
-  <a href="https://opensource.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=opensource" width="60" height="60"></a>
-  <a href="https://discordapp.com/users/1081189420780240917/"><img src="https://go-skill-icons.vercel.app/api/icons?i=discord" width="60" height="60"></a>
-  <a href="https://discord.js.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=discordjs" width="60" height="60"></a>
-  <a href="https://telegram.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=telegram" width="60" height="60"></a>
-  <a href="https://revolt.chat/"><img src="https://go-skill-icons.vercel.app/api/icons?i=revolt" width="60" height="60"></a>
-</div>
+       Dec Jan Feb Mar  Apr May  Jun Jul Aug  Sep Oct Nov
+      ·····░··░░·░░░·░·░····░░░░··░░··░░··░················
+  Mon ··········░····░·░····░·░···················▒········
+      ········░·░░░···░·····░·░······░·········░···░·······
+  Wed ·····░··░░▓▒░·░·······█················░·········░··
+      ········░·░·░░········▓·░·····░··░·······▒··········
+  Fri ·······░··░···▒·░░·······░····░··▒····░··▒··········
+      ·······▒····░···░·····░···░····▒················░···
 
----
+  less · ░ ▒ ▓ █ more    428 contributions in the last year
 
-### Graphics and Design Tools
-<div align="center">
-  <a href="https://www.blender.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=blender" width="60" height="60"></a>
-  <a href="https://fonts.google.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=fonts" width="60" height="60"></a>
-  <a href="https://www.w3.org/Graphics/SVG/"><img src="https://go-skill-icons.vercel.app/api/icons?i=svg" width="60" height="60"></a>
-</div>
+  longest streak .. 5 days
+  current streak .. 0 days
+  best day ........ 2026-05-06 (38 contributions)
+  updated ......... 2026-12-01 23:12 UTC
+</pre>
+<!-- ascii-graph:end -->
 
----
+<!--
+  Spotify "now playing": the widget's token was revoked. Log in again at
+  https://github.com/kittinan/spotify-github-profile and uncomment this:
 
-### Other
-<div align="center">
-  <a href="https://www.torproject.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=tor" width="60" height="60"></a>
-  <a href="https://www.raspberrypi.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=raspberrypi" width="60" height="60"></a>
-  <a href="https://www.nginx.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=nginx" width="60" height="60"></a>
-  <a href="https://stripe.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=stripe" width="60" height="60"></a>
-  <a href="https://www.google.com/chrome/"><img src="https://go-skill-icons.vercel.app/api/icons?i=chrome" width="60" height="60"></a>
-  <a href="https://www.mozilla.org/firefox/"><img src="https://go-skill-icons.vercel.app/api/icons?i=firefox" width="60" height="60"></a>
-  <a href="https://duckduckgo.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=duckduckgo" width="60" height="60"></a>
-  <a href="#"><img src="https://go-skill-icons.vercel.app/api/icons?i=echo" width="60" height="60"></a>
-  <a href="https://analytics.google.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=googleanalytics" width="60" height="60"></a>
-  <a href="https://www.markdownguide.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=markdown" width="60" height="60"></a>
-  <a href="https://www.gnu.org/software/bash/"><img src="https://go-skill-icons.vercel.app/api/icons?i=bash" width="60" height="60"></a>
-  <a href="https://www.vim.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=vim" width="60" height="60"></a>
-  <a href="https://chat.openai.com/"><img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt" width="60" height="60"></a>
-  <a href="https://hyprland.org/"><img src="https://go-skill-icons.vercel.app/api/icons?i=hyprland" width="60" height="60"></a>
-  <a href="https://htop.dev/"><img src="https://go-skill-icons.vercel.app/api/icons?i=htop" width="60" height="60"></a>
-</div>
+<pre>
+<b>kirill@pm-kirill:~$</b> spotify --now-playing
+</pre>
 
----
+<img src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31wwplzbvn26xo6msimnxpmzrvou&redirect=true&cover_image=true&theme=natemoo-re&show_offline=true&background_color=0d1117&interchange=true&bar_color=ff8c00&bar_color_cover=false" alt="Spotify now playing">
+-->
 
-### Connect with Me:
-- [Dev.to](https://dev.to/pmkirill)
-- [YouTube](https://www.youtube.com/c/pm-kirill)
-- [Discord](https://discordapp.com/users/1081189420780240917/)
+<pre>
+<b>kirill@pm-kirill:~$</b> cat contacts.txt
 
-Thanks to [JetBrains](https://www.jetbrains.com/?from=inputmask) for providing a free license for their excellent WebStorm IDE.  
-<a href="https://www.jetbrains.com/?from=inputmask"><img src="https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg" alt="JetBrains" width="100"></a>
+  ┌──────────────┬──────────────┬──────────────┬──────────────────────┐
+  │ <a href="https://dev.to/pmkirill">dev.to</a>       │ <a href="https://www.youtube.com/c/pm-kirill">youtube</a>      │ <a href="https://discordapp.com/users/1081189420780240917/">discord</a>      │ <a href="https://www.buymeacoffee.com/PM-Kirill">buy me a coffee</a>      │
+  └──────────────┴──────────────┴──────────────┴──────────────────────┘
 
----
+<b>kirill@pm-kirill:~$</b> echo "thanks, JetBrains"
 
-<div align="center">
-  <p align="left">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view.svg?uid=31wwplzbvn26xo6msimnxpmzrvou&redirect=true&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=true&bar_color=53b14f&bar_color_cover=false" alt="Spotify Status">
-  </p>
-  <br>
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=PM-KIRILL&bg_color=202124&color=fcfcfa&line=c4e3ff&point=ff7700&area=true&hide_border=true" alt="GitHub Activity Graph" width="100%">
-  </a>
-</div>
+  Thanks to <a href="https://www.jetbrains.com/?from=inputmask">JetBrains</a> for a free licence for their excellent WebStorm IDE.
+</pre>
 
----
+<a href="https://www.jetbrains.com/?from=inputmask"><img src="https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg" alt="JetBrains" width="64"></a>
 
-### Support Me:
-[Buy Me a Coffee](https://www.buymeacoffee.com/PM-Kirill)
-
-![footer](footer.webp)
+<pre>
+<b>kirill@pm-kirill:~$</b> exit
+logout
+Connection to github.com/PM-KIRILL closed.
+</pre>
